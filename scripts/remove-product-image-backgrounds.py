@@ -7,6 +7,8 @@ from pathlib import Path
 
 from PIL import Image
 
+import utils.transport
+import utils.session
 THRESHOLD = 252
 SOFTNESS = 22
 
